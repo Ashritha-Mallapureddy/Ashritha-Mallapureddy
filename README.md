@@ -5,7 +5,7 @@ M.Sc. Supply Chain Management, SRH University Cologne · Halver, Germany
 
 [ashrithamallapureddy@gmail.com](mailto:ashrithamallapureddy@gmail.com)
 
-M.Sc. student in supply chain management, in the second semester at SRH University Cologne. Procurement and analytics experience at Amazon in Hyderabad, and earlier procurement coordination at D+D Architects in Visakhapatnam. The public repositories are samples I can open and walk through. The rows in them are synthetic. They are not exports from an employer system.
+M.Sc. student in supply chain management, in the second semester at SRH University Cologne. Supply chain analysis at HCLTech, procurement and analytics experience at Amazon in Hyderabad, and earlier procurement coordination at D+D Architects in Visakhapatnam. The public repositories are samples I can open and walk through. The rows in them are synthetic. They are not exports from an employer system.
 
 **Website:** [ashritha-mallapureddy.github.io](https://ashritha-mallapureddy.github.io/)
 
@@ -17,6 +17,13 @@ M.Sc. student in supply chain management, in the second semester at SRH Universi
 | [Agentic CX desk](https://github.com/Ashritha-Mallapureddy/agentic-sc-digital-twin) | Customer promise and 2026 CBAM certificate cost. Steel, fertilisers, aluminium, cement and hydrogen, including the installations behind the invoice. | [Open the desk](https://ashritha-mallapureddy.github.io/agentic-sc-digital-twin/) |
 
 ## Experience
+
+**Supply Chain Analyst** · HCLTech · Apr 2025 – Mar 2026
+
+- Built and maintained live Power BI dashboards for supply chain and operations KPIs, covering inventory, procurement, and delivery performance.
+- Extracted, validated, and analysed SAP and SAP S/4HANA Materials Management data, including material masters, stock movements, purchase orders, and goods receipts.
+- Explored operational datasets to find exceptions, reconcile discrepancies, and prepare recurring MIS reports for procurement, planning, and operations stakeholders.
+- Tracked KPI and SLA performance, documented reporting definitions, and turned recurring data issues into clearer checks for the teams that used the reports.
 
 **Procurement & Supply Chain Specialist** · Amazon · Hyderabad · Sep 2024 – Mar 2025
 
