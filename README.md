@@ -13,7 +13,7 @@ M.Sc. student in supply chain management, in the second semester at SRH Universi
 
 | Case | What it is | Open |
 | --- | --- | --- |
-| [HCLTech Materials Management KPIs](https://github.com/Ashritha-Mallapureddy/hcltech-mm-kpi-dashboard) | Supply Chain Analyst, HCLTech, Apr 2025 – Mar 2026. Live Power BI-style dashboards for inventory, procurement, and delivery, built on a sample shaped like SAP S/4HANA Materials Management. | [View the dashboard](https://ashritha-mallapureddy.github.io/hcltech-mm-kpi-dashboard/) |
+| <a href="https://github.com/Ashritha-Mallapureddy/hcltech-mm-kpi-dashboard">HCLTech Materials Management KPIs</a> | Supply Chain Analyst, HCLTech, Apr 2025 – Mar 2026. Live Power BI-style dashboards for inventory, procurement, and delivery, built on a sample shaped like SAP S/4HANA Materials Management. | <a href="https://ashritha-mallapureddy.github.io/hcltech-mm-kpi-dashboard/">Open the live dashboard</a> |
 | [Packaging and logistics KPIs](https://github.com/Ashritha-Mallapureddy/amazon-logistics-kpi-dashboard) | Procurement & Supply Chain Specialist, Amazon Hyderabad, Sep 2024 – Mar 2025. Shipment deviations, root cause, delivery reliability, and an EMEA document audit. | [View the dashboard](https://ashritha-mallapureddy.github.io/amazon-logistics-kpi-dashboard/) |
 | [Agentic CX desk](https://github.com/Ashritha-Mallapureddy/agentic-sc-digital-twin) | Customer promise and 2026 CBAM certificate cost. Steel, fertilisers, aluminium, cement and hydrogen, including the installations behind the invoice. | [Open the desk](https://ashritha-mallapureddy.github.io/agentic-sc-digital-twin/) |
 
