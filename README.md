@@ -59,7 +59,7 @@ These are on the CV. They are not separate repositories here.
 
 ## Certifications
 
-Six Sigma Yellow Belt · Lean Six Sigma Foundations · Process Improvement Foundations · Root Cause Analysis · SAP S/4HANA Purchasing & Procurement · SAP S/4HANA Inventory Management · Excel: Power Query · Excel: PivotTables · Supply Chain Management: Beginner to Advanced · The Blue Connection (Sustainable SCM)
+[Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/users/mallapureddyashritha-5366/credentials/f5222ddf1a4ef836) · Six Sigma Yellow Belt · Lean Six Sigma Foundations · Process Improvement Foundations · Root Cause Analysis · SAP S/4HANA Purchasing & Procurement · SAP S/4HANA Inventory Management · Excel: Power Query · Excel: PivotTables · Supply Chain Management: Beginner to Advanced · The Blue Connection (Sustainable SCM)
 
 ## Languages
 
