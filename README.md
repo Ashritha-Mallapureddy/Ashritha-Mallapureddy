@@ -5,7 +5,7 @@ M.Sc. Supply Chain Management, SRH University Cologne · Halver, Germany
 
 [ashrithamallapureddy@gmail.com](mailto:ashrithamallapureddy@gmail.com)
 
-M.Sc. student in supply chain management, in the second semester at SRH University Cologne. Supply chain analysis at HCLTech, procurement and analytics experience at Amazon in Hyderabad, and earlier procurement coordination at D+D Architects in Visakhapatnam. The public repositories are samples I can open and walk through. The rows in them are synthetic. They are not exports from an employer system.
+M.Sc. student in supply chain management, in the second semester at SRH University Cologne. Supply chain analysis at HCLTech in Chennai, India, procurement and analytics experience at Amazon in Hyderabad, and earlier procurement coordination at D+D Architects in Visakhapatnam. The public repositories are samples I can open and walk through. The rows in them are synthetic. They are not exports from an employer system.
 
 **Website:** [ashritha-mallapureddy.github.io](https://ashritha-mallapureddy.github.io/)
 
@@ -13,13 +13,13 @@ M.Sc. student in supply chain management, in the second semester at SRH Universi
 
 | Case | What it is | Open |
 | --- | --- | --- |
-| <a href="https://github.com/Ashritha-Mallapureddy/hcltech-mm-dashboard">HCLTech Materials Management KPIs</a> | Supply Chain Analyst, HCLTech, Apr 2025 – Mar 2026. Live Power BI-style dashboards for inventory, procurement, and delivery, including bivariate and multivariate analysis, built on a sample shaped like SAP S/4HANA Materials Management. | <a href="https://ashritha-mallapureddy.github.io/hcltech-mm-dashboard/">Open the live dashboard</a> |
+| <a href="https://github.com/Ashritha-Mallapureddy/hcltech-mm-dashboard">HCLTech Materials Management KPIs</a> | Supply Chain Analyst, HCLTech, Chennai, India, Apr 2025 – Mar 2026. Live Power BI-style dashboards for inventory, procurement, and delivery, including bivariate and multivariate analysis, built on a sample shaped like SAP S/4HANA Materials Management. | <a href="https://ashritha-mallapureddy.github.io/hcltech-mm-dashboard/">Open the live dashboard</a> |
 | [Packaging and logistics KPIs](https://github.com/Ashritha-Mallapureddy/amazon-logistics-kpi-dashboard) | Procurement & Supply Chain Specialist, Amazon Hyderabad, Sep 2024 – Mar 2025. Shipment deviations, root cause, delivery reliability, and an EMEA document audit. | [View the dashboard](https://ashritha-mallapureddy.github.io/amazon-logistics-kpi-dashboard/) |
 | [Agentic CX desk](https://github.com/Ashritha-Mallapureddy/agentic-sc-digital-twin) | Customer promise and 2026 CBAM certificate cost. Steel, fertilisers, aluminium, cement and hydrogen, including the installations behind the invoice. | [Open the desk](https://ashritha-mallapureddy.github.io/agentic-sc-digital-twin/) |
 
 ## Experience
 
-**Supply Chain Analyst** · HCLTech · Apr 2025 – Mar 2026
+**Supply Chain Analyst** · HCLTech · Chennai, India · Apr 2025 – Mar 2026
 
 - Built and maintained live Power BI dashboards for supply chain and operations KPIs, covering inventory, procurement, and delivery performance.
 - Extracted, validated, and analysed SAP and SAP S/4HANA Materials Management data, including material masters, stock movements, purchase orders, and goods receipts.
